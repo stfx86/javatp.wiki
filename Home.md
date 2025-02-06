@@ -1,2 +1,2 @@
-Welcome to the javatp wiki!
-i think the  code is not clear , not that code but still clear 
+
+i think the  code is clear  , not that good  but still clear 
